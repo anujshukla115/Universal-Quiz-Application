@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Universal Quiz Platform | Class 1-12 + Graduation + Job Prep</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-container">
+    <div class="header">
+        <div class="logo">
+            <h1>🎓 Universal Quiz Platform</h1>
+            <p>Class 1-12 | Graduation | Job Preparation | Competitive Exams</p>
+        </div>
+        <div class="stats">
+            <div class="stat-card"><span>5000+</span><span>Questions</span></div>
+            <div class="stat-card"><span>50+</span><span>Subjects</span></div>
+            <div class="stat-card"><span>3</span><span>Difficulty Levels</span></div>
+        </div>
+    </div>
+
+    <div class="nav-tabs">
+        <button class="tab-btn active" data-tab="school">🏫 School (1-12)</button>
+        <button class="tab-btn" data-tab="graduation">🎓 Graduation</button>
+        <button class="tab-btn" data-tab="job">💼 Job Preparation</button>
+    </div>
+
+    <div class="main-content">
+        <!-- School Panel (Class 1-12) -->
+        <div id="school-panel" class="selection-panel active">
+            <div class="selector-group">
+                <label>📚 Select Class</label>
+                <select id="school-class">
+                    <option value="1">Class 1</option>
+                    <option value="2">Class 2</option>
+                    <option value="3">Class 3</option>
+                    <option value="4">Class 4</option>
+                    <option value="5">Class 5</option>
+                    <option value="6">Class 6</option>
+                    <option value="7">Class 7</option>
+                    <option value="8">Class 8</option>
+                    <option value="9">Class 9</option>
+                    <option value="10">Class 10</option>
+                    <option value="11">Class 11 - Science</option>
+                    <option value="12">Class 12 - Commerce</option>
+                    <option value="13">Class 12 - Arts</option>
+                </select>
+            </div>
+            <div class="selector-group">
+                <label>📖 Subject</label>
+                <select id="school-subject">
+                    <option value="mathematics">Mathematics</option>
+                    <option value="science">Science</option>
+                    <option value="english">English</option>
+                    <option value="gk">General Knowledge</option>
+                    <option value="computer">Computer Science</option>
+                    <option value="hindi">Hindi</option>
+                    <option value="evs">Environmental Studies</option>
+                </select>
+            </div>
+            <div class="selector-group">
+                <label>⚡ Difficulty Level</label>
+                <select id="school-difficulty">
+                    <option value="easy">Easy 🌱</option>
+                    <option value="medium">Medium ⚡</option>
+                    <option value="hard">Hard 🔥</option>
+                </select>
+            </div>
+            <div class="sound-toggle-container">
+                <label class="switch">
+                    <input type="checkbox" id="sound-toggle" checked>
+                    <span class="slider round"></span>
+                </label>
+                <span>🔊 Sound Effects</span>
+            </div>
+            <button class="start-btn" onclick="window.quizApp.startQuiz('school')">🚀 Start Quiz</button>
+        </div>
+
+        <!-- Graduation Panel -->
+        <div id="graduation-panel" class="selection-panel">
+            <div class="selector-group">
+                <label>🎓 Stream / Course</label>
+                <select id="grad-stream">
+                    <option value="bca">BCA (Computer Applications)</option>
+                    <option value="bba">BBA (Business Admin)</option>
+                    <option value="bsc_cs">BSc Computer Science</option>
+                    <option value="ba_psychology">BA Psychology</option>
+                    <option value="bcom">BCom (Commerce)</option>
+                    <option value="llb">LLB (Law)</option>
+                    <option value="btech">BTech Engineering</option>
+                </select>
+            </div>
+            <div class="selector-group">
+                <label>📚 Subject</label>
+                <select id="grad-subject">
+                    <option value="dsa">Data Structures & Algorithms</option>
+                    <option value="dbms">Database Management System</option>
+                    <option value="python">Python Programming</option>
+                    <option value="aptitude">Quantitative Aptitude</option>
+                    <option value="os">Operating System</option>
+                    <option value="cn">Computer Networks</option>
+                    <option value="accounting">Financial Accounting</option>
+                </select>
+            </div>
+            <div class="selector-group">
+                <label>🎯 Difficulty</label>
+                <select id="grad-difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+            <div class="sound-toggle-container">
+                <label class="switch">
+                    <input type="checkbox" id="sound-toggle-grad" checked>
+                    <span class="slider round"></span>
+                </label>
+                <span>🔊 Sound Effects</span>
+            </div>
+            <button class="start-btn" onclick="window.quizApp.startQuiz('graduation')">🎓 Start Quiz</button>
+        </div>
+
+        <!-- Job Preparation Panel -->
+        <div id="job-panel" class="selection-panel">
+            <div class="selector-group">
+                <label>💼 Exam Category</label>
+                <select id="job-exam">
+                    <option value="ssc">SSC / Govt Exams</option>
+                    <option value="banking">Banking (SBI/IBPS)</option>
+                    <option value="placement">IT Placement</option>
+                    <option value="teaching">Teaching (CTET/TET)</option>
+                    <option value="defence">Defence Exams</option>
+                    <option value="upsc">UPSC Civil Services</option>
+                </select>
+            </div>
+            <div class="selector-group">
+                <label>📖 Subject / Section</label>
+                <select id="job-subject">
+                    <option value="reasoning">Logical Reasoning</option>
+                    <option value="quant">Quantitative Aptitude</option>
+                    <option value="english">English Grammar</option>
+                    <option value="gk">General Awareness</option>
+                    <option value="computer">Computer Knowledge</option>
+                    <option value="current_affairs">Current Affairs</option>
+                </select>
+            </div>
+            <div class="selector-group">
+                <label>⚡ Difficulty</label>
+                <select id="job-difficulty">
+                    <option value="easy">Beginner</option>
+                    <option value="medium">Intermediate</option>
+                    <option value="hard">Expert</option>
+                </select>
+            </div>
+            <div class="sound-toggle-container">
+                <label class="switch">
+                    <input type="checkbox" id="sound-toggle-job" checked>
+                    <span class="slider round"></span>
+                </label>
+                <span>🔊 Sound Effects</span>
+            </div>
+            <button class="start-btn" onclick="window.quizApp.startQuiz('job')">🏆 Start Exam Mode</button>
+        </div>
+
+        <!-- Quiz Interface -->
+        <div id="quiz-section" class="quiz-section">
+            <div class="quiz-header">
+                <div class="quiz-info" id="quiz-path-display">Path: Loading...</div>
+                <div class="quiz-info">Question <span id="current-q-num">1</span>/<span id="total-q-count">0</span></div>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" id="quiz-progress"></div></div>
+            <div id="question-container"></div>
+            <div class="quiz-controls">
+                <button class="nav-quiz-btn" id="prev-btn" onclick="window.quizApp.prevQuestion()">◀ Previous</button>
+                <button class="nav-quiz-btn submit-btn" id="next-submit-btn" onclick="window.quizApp.nextOrSubmit()">Next ▶</button>
+            </div>
+            <button class="start-btn back-btn" onclick="window.quizApp.resetToSelection()">🏠 Back to Selection</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
